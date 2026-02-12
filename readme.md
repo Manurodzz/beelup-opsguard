@@ -2,7 +2,7 @@
 
 ![Version](https://img.shields.io/badge/version-v55.0.0-blue) ![Stack](https://img.shields.io/badge/stack-Google%20Apps%20Script%20%7C%20Looker%20Studio-orange) ![Status](https://img.shields.io/badge/status-Production-green)
 
-**OpsGuard** es una plataforma de observabilidad y orquestación operativa diseñada para monitorear, diagnosticar y gestionar la salud de infraestructura IoT distribuida (+3,000 dispositivos) mediante **observabilidad operativa continua basada en snapshots horarios**.
+**OpsGuard** es una plataforma de observabilidad y orquestación operativa diseñada para monitorear, diagnosticar y gestionar la salud de infraestructura IoT distribuida (+3,000 dispositivos) mediante **análisis continuo basado en snapshots horarios**.
 
 ---
 
